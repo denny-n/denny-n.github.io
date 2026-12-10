@@ -1,0 +1,102 @@
+.collapsible-button {
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    text-align: left;
+    outline: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+}
+
+.collapsible-button:hover {
+    background-color: #525252;
+}
+
+.collapsible-button:after {
+    content: '+';
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    float: right;
+    margin-left: 5px;
+}
+
+.active:after {
+    content: "-";
+}
+
+.collapsible-content {
+    padding: 0 0px;
+    background-color: transparent;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    align-items: flex-end;
+}
+
+.button-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.nav-card {
+    display: flex;
+    /* Pushes header to left and arrow to right */
+    justify-content: space-between;
+    /* Vertically centers the header and arrow */
+    align-items: center;
+
+    width: 97%;
+    box-sizing: border-box;
+    padding: 16px 20px;
+    background-color: #333;
+    border: none;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.2s ease-in-out;
+}
+
+.nav-card:hover {
+    background-color: #525252;
+    border-color: #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.nav-header {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+.nav-arrow {
+    color: #ffffff; /* Matches your highlight color */
+    transition: transform 0.2s ease-in-out;
+}
+
+/* Makes the arrow "pop" when you hover over the button */
+.nav-card:hover .nav-arrow {
+    transform: translateX(3px);
+}
+
+h1 {
+    margin: 0;
+    line-height: 0;
+}
+
+h2 {
+    margin: 0;
+    line-height: 2.0;
+}
