@@ -2,7 +2,7 @@ title: Denny Nguyen
 description: >-
   
 baseurl: "" # subpath of site
-url: "" # the base hostname & protocol for site
+url: "https://denny-n.github.io" # the base hostname & protocol for site
 
 # Build settings
 theme: minima
