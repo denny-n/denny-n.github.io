@@ -31,17 +31,16 @@
 }
 
 .collapsible-content {
-    padding: 0 0px;
+    padding: 0;
     background-color: transparent;
     max-height: 0;
     overflow: hidden;
     transition: max-height 0.2s ease-out;
-
     display: flex;
     flex-direction: column;
     gap: 12px;
     width: 100%;
-    align-items: flex-end;
+    align-items: stretch; 
 }
 
 .button-list {
@@ -53,12 +52,11 @@
 
 .nav-card {
     display: flex;
-    /* Pushes header to left and arrow to right */
     justify-content: space-between;
-    /* Vertically centers the header and arrow */
     align-items: center;
-
     width: 97%;
+    margin-left: auto; 
+    
     box-sizing: border-box;
     padding: 16px 20px;
     background-color: #333;
@@ -82,11 +80,10 @@
 }
 
 .nav-arrow {
-    color: #ffffff; /* Matches your highlight color */
+    color: #ffffff;
     transition: transform 0.2s ease-in-out;
 }
 
-/* Makes the arrow "pop" when you hover over the button */
 .nav-card:hover .nav-arrow {
     transform: translateX(3px);
 }
