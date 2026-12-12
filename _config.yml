@@ -18,78 +18,78 @@ sass:
 # Header page order
 header_pages:
   - title: Skills
-    url: /skills/
+    url: /skills
   - title: Projects
-    url: /projects/
+    url: /projects
   #- title: Blog - Currently a todo, so leaving it hidden for now.
   #  url: /blog/
   - title: Resume
-    url: /resume/
+    url: /resume
 
 skills_page:
   - header: "Programming Languages"
     pages:
       - title: C++
-        url: /skills/c-plus-plus/
+        url: /skills/c-plus-plus
       - title: C#
-        url: /skills/c-sharp/
+        url: /skills/c-sharp
       - title: C
-        url: /skills/c/
+        url: /skills/c
       - title: Lua
-        url: /skills/lua/
+        url: /skills/lua
       - title: Python
-        url: /skills/python/
+        url: /skills/python
       - title: Java
-        url: /skills/java/
+        url: /skills/java
       - title: HTML/CSS
-        url: /skills/html-css/
+        url: /skills/html-css
       - title: JavaScript
-        url: /skills/javascript/
+        url: /skills/javascript
   - header: "Tools"
     pages:
       - title: Visual Studio
-        url: /skills/visual-studio/
+        url: /skills/visual-studio
       - title: CLI (PowerShell/Bash/Zsh)
-        url: /skills/cli/
+        url: /skills/cli
       - title: Git (CLI, GitHub)
-        url: /skills/git/
+        url: /skills/git
       - title: Unity
-        url: /skills/unity/
+        url: /skills/unity
       - title: Godot
-        url: /skills/godot/
+        url: /skills/godot
       - title: Blender
-        url: /skills/blender/
+        url: /skills/blender
   - header: "Systems"
     pages:
       - title: Windows 10/11
-        url: /skills/windows/
+        url: /skills/windows
       - title: macOS
-        url: /skills/macos/
+        url: /skills/macos
       - title: Linux (Ubuntu, Debian)
-        url: /skills/linux/
+        url: /skills/linux
 
 projects_page:
   - header: "2025"
     pages:
     - title: Guitar Legend - Senior Capstone [Video Game] (C#, Unity)
-      url: /projects/guitar-legend/
+      url: /projects/guitar-legend
     - title: aCloud [Frontend/Backend Website] (ASP.NET Core MVC, C#, HTML/CSS)
-      url: /projects/acloud/
+      url: /projects/acloud
     - title: QView [Android App] (Flutter, Dart)
-      url: /projects/flutter/
+      url: /projects/flutter
     - title: OpenGL 3D Renderer (C++)
-      url: /projects/opengl-renderer/
+      url: /projects/opengl-renderer
     - title: 2D Game Engine (C++)
-      url: /projects/2d-game-engine/
+      url: /projects/2d-game-engine
   - header: "2024"
     pages:
     - title: Rovolt [Video Game] (Unity, C#)
-      url: /projects/rovolt/
+      url: /projects/rovolt
     - title: Tidal Waves [Video Game] (Unity, C#)
-      url: /projects/tidal-waves/
+      url: /projects/tidal-waves
     - title: Scheduler [App] (Java)
-      url: /projects/scheduler/
+      url: /projects/scheduler
   - header: "2023"
     pages:
       - title: Burtle (Shell) (C++)
-        url: /projects/burtle/
+        url: /projects/burtle
